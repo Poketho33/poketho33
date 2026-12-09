@@ -48,7 +48,7 @@
       <br>Javascript
     </td>
     <td align="center" width="96">
-      <a><img src="https://cdn.simpleicons.org/nextdotjs/white" width="48" height="48" alt="NEXT.js icon" style="filter:invert" /></a>
+      <a><img src="https://cdn.simpleicons.org/nextdotjs/white" width="48" height="48" alt="NEXT.js icon" /></a>
       <br>NEXT.js
     </td>
   </tr>
