@@ -2,7 +2,7 @@
 
 <p>
     I'm an electrical engineer interested in exploring embedded systems and open-source projects, with a background in web and game dev.
-<p>
+</p>
 
 <p align="left">
   <a href="https://www.thomaseleveld.com/"><img alt="Website" src="https://img.shields.io/website?url=https://www.thomaseleveld.com/"></a>
