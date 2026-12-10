@@ -1,15 +1,11 @@
-<h1> <img src="https://emojis.slackmojis.com/emojis/images/1666364400/61854/squirtle_jammin.gif?1666364400" width="30"/> Hi! I'm Thomas Eleveld </h1>
+## <img src="https://emojis.slackmojis.com/emojis/images/1666364400/61854/squirtle_jammin.gif?1666364400" width="30"/> Hi! I'm Thomas Eleveld 
 
-<p>
-    I'm an electrical engineer interested in exploring embedded systems and open-source projects, with a background in web and game dev.
-</p>
+I'm an electrical engineer interested in exploring embedded systems and open-source projects, with a background in web and game dev.
 
-<p align="left">
-  <a href="https://www.thomaseleveld.com/"><img alt="Website" src="https://img.shields.io/website?url=https://www.thomaseleveld.com/"></a>
-  <a href="https://github.com/Poketho33"><img src="https://komarev.com/ghpvc/?username=poketho33" alt="page views" /></a>
-</p>
+[![Portfolio](https://img.shields.io/website?url=https://www.thomaseleveld.com/)](https://www.thomaseleveld.com/)
+[![Github page views](https://komarev.com/ghpvc/?username=poketho33)](https://github.com/Poketho33)
 
-<h2 align="left" id="aboutme">A little about me</h2>
+## A little about me
 
 - <img src="https://emojis.slackmojis.com/emojis/images/1659363037/60402/popcorn.gif" width="30" align="middle" style="vertical-align: middle;" /> Favorite movie: **Spiderman: Into the Spider-Verse** [& more...]
 - <img src="https://emojis.slackmojis.com/emojis/images/1643515411/14304/celeste-strawberry.gif?1643515411" width="30" align="middle" style="vertical-align: middle;" /> Favorite game: **Celeste** [completion: 100%]
@@ -17,7 +13,7 @@
 - <img src="https://emojis.slackmojis.com/emojis/images/1643510247/36373/pc.gif?1643510247" width="30" align="middle" style="vertical-align: middle;" /> Distro: **Fedora KDE**
 
 
-<h2 align="left"> Favorite Tech</h2>
+## Favorite Tech
 
 > Tools and languages I like to work with, but I'm always interested in learning more.
 
@@ -54,8 +50,9 @@
   </tr>
 </table>
 
-<h2 align="left" id="tech">Contributions</h2>
+
+## Contributions
 
 > Most of my contributions are personal projects, but I’m expanding my horizons for collaborations!
 
-<img align="center" src="https://streak-stats.demolab.com/?user=poketho33&theme=dark" alt="GitHub streak stats for poketho33" />
+![GitHub streak stats for poketho33](https://streak-stats.demolab.com/?user=poketho33&theme=dark)
